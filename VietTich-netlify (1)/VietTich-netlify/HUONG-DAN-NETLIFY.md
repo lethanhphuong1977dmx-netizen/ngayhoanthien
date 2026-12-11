@@ -31,7 +31,8 @@ netlify deploy --prod
 Kéo-thả chỉ đưa lên phần tĩnh. Khi đó website vẫn xem được (chế độ **chỉ xem**, đọc dữ liệu từ `public/data/`), nhưng **không đăng nhập/chỉnh sửa được** vì Function không chạy.
 
 ## Mật khẩu & bảo mật (QUAN TRỌNG khi lên mạng)
-- Nếu **không** đặt `ADMIN_PASSWORD`, hệ thống dùng mật khẩu mặc định `viettichvanhoc123` — ai biết mật khẩu này đều đăng nhập được. **Hãy đặt biến `ADMIN_PASSWORD` riêng ngay sau khi deploy.**
+- Nếu không đặt `ADMIN_PASSWORD`, hệ thống sẽ sử dụng mật khẩu mặc định được cấu hình trong mã nguồn. Ai biết mật khẩu này đều có thể đăng nhập.
+- Hãy đặt biến `ADMIN_PASSWORD` riêng trong Netlify ngay sau khi deploy.
 - Tùy chọn: đặt thêm `SESSION_SECRET` (chuỗi ngẫu nhiên dài) để ký phiên đăng nhập. Đổi mật khẩu sẽ tự đăng xuất các phiên cũ.
 - Nhập sai mật khẩu 5 lần sẽ bị khóa 10 phút (theo địa chỉ IP).
 - Khóa Google Maps (nếu dùng) hiển thị công khai trên trình duyệt: hãy **giới hạn theo HTTP referrer** là tên miền Netlify của bạn trong Google Cloud.
