@@ -1,6 +1,6 @@
 [build]
   publish = "public"
-  command = "echo Khong can build"
+  command = "npm install"
 
 [build.environment]
   NODE_VERSION = "20"
