@@ -68,7 +68,7 @@ const pickFig = b => {
 };
 
 /* ======================  Netlify Function: API Việt Tích  ====================== */
-const PASS = (process.env.ADMIN_PASSWORD || 'viettichvanhoc123').trim();
+const PASS = (process.env.ADMIN_PASSWORD || '').trim();
 const SECRET = process.env.SESSION_SECRET || ('vt|' + PASS);
 const db = () => getStore({ name: 'viettich', consistency: 'strong' });
 const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
